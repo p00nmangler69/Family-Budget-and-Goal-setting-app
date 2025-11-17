@@ -1,5 +1,13 @@
 # Family-Budget-and-Goal-setting-app
 
+A lightweight desktop dashboard to bundle tax-advantaged accounts, debts, savings goals, a budget, and free-item finds in one place. The app keeps everything editable (no hard-coding), tracks how multiple accounts roll into larger goals, and includes a compound-growth calculator aimed at age 65 (2065) using an 8% annual return assumption.
+
+## Features
+- Dashboard view that surfaces net worth (assets minus debts), debt totals, free-item value, and progress bars for each goal (green) and debt share (red).
+- Add/update/delete any account type (FHSA, RRSP, TFSA, savings, or custom) and link them to bigger goals like a house down payment.
+- Create/update/delete goals with targets and see aggregated progress from the linked accounts.
+- Dedicated debt tab to list balances and rates, plus a budget tab for common expense categories.
+- Track and remove free items by category (furniture, food, clothes, toys, entertainment, other) and view a pie chart of the savings mix.
 A lightweight desktop dashboard to bundle tax-advantaged accounts, debts, savings goals, and free-item finds in one place. The app keeps everything editable (no hard-coding), tracks how multiple accounts roll into larger goals, and includes a compound-growth calculator aimed at age 65 (2065) using an 8% annual return assumption.
 
 ## Features
