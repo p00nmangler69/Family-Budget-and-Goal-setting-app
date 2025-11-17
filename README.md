@@ -8,6 +8,12 @@ A lightweight desktop dashboard to bundle tax-advantaged accounts, debts, saving
 - Create/update/delete goals with targets and see aggregated progress from the linked accounts.
 - Dedicated debt tab to list balances and rates, plus a budget tab for common expense categories.
 - Track and remove free items by category (furniture, food, clothes, toys, entertainment, other) and view a pie chart of the savings mix.
+A lightweight desktop dashboard to bundle tax-advantaged accounts, debts, savings goals, and free-item finds in one place. The app keeps everything editable (no hard-coding), tracks how multiple accounts roll into larger goals, and includes a compound-growth calculator aimed at age 65 (2065) using an 8% annual return assumption.
+
+## Features
+- Add/update/delete any account type (FHSA, RRSP, TFSA, debts, savings, or custom) and link them to bigger goals like a house down payment.
+- Create/update/delete goals with targets and see aggregated progress from the linked accounts.
+- Track and remove free items you’ve collected and watch a lifetime savings total grow.
 - Compound-growth calculator with configurable starting balance and monthly contributions to project value in 2065 at 8% YoY.
 - Data saved locally to `data.json` so you can tweak or reset the plan without code changes.
 
